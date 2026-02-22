@@ -1,0 +1,5 @@
+{
+  "name": "MiniSocial",
+  "description": "A simple social media platform with posts, messaging, and friends.",
+  "requestFramePermissions": []
+}
